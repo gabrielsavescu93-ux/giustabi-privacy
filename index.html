@@ -1,29 +1,67 @@
 <!doctype html>
-<html lang="en">
-<head>
+<html lang="ro"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BighiPlay privacy policy | Giustabi</title>
-<link rel="stylesheet" href="privacy.css">
-<link rel="canonical" href="https://gabrielsavescu93-ux.github.io/giustabi-privacy/">
-
-</head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BighiPlay · Alege limba</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fffaf0;color:#153f38;font:18px/1.5 "Segoe UI",sans-serif;min-height:100svh;display:flex;flex-direction:column}
+header,main,footer{width:min(89%,1170px);margin-inline:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:24px 0}
+header{border-bottom:1px solid #e1e4d4}
+.brand,h1{font:900 34px/1.05 "Trebuchet MS",sans-serif;letter-spacing:-.05em}
+span{color:#bd511e}
+small{font-size:14px;font-weight:600;color:#487248}
+main{flex:1;display:grid;grid-template-columns:41% 52%;gap:7%;align-items:center;padding:56px 0 74px}
+h1{font-size:clamp(42px,5.25vw,74px);margin:0}
+p{margin:8px 0 28px;color:#47675d;font-size:20px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+a{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:13px 20px;border-radius:20px;background:#fffef9;color:#153f38;text-decoration:none;font-weight:650;border:1px solid #c8d6bf;box-shadow:0 3px #dce5d2;transition:transform .15s}
+a:after{content:"→";font-size:23px;line-height:1}
+a:first-child{grid-column:1/-1}
+a:first-child,a:hover,a:focus-visible{background:#17634e;color:white;border-color:#17634e;box-shadow:0 3px #0e4639}
+a:hover{transform:translateY(-2px)}
+a:focus-visible{outline:3px solid #bd511e;outline-offset:4px}
+figure{margin:0;position:relative;isolation:isolate}
+figure:before{content:"";position:absolute;inset:0;background:#f5c769;transform:rotate(4deg);border-radius:24% 12% 25% 12%;z-index:-1}
+.land{width:100%;aspect-ratio:1.35;object-fit:cover;border-radius:24% 12% 25% 12%;display:block}
+.rex{position:absolute;width:52%;bottom:-9%;left:-6%;filter:drop-shadow(0 10px 6px #36250940)}
+footer{border-top:1px solid #d6dacb;font-size:15px;color:#47675d}
+@media(max-width:850px){
+header,footer{padding:16px 0}
+main{display:flex;flex-direction:column;justify-content:center;gap:30px;padding:24px 0 32px}
+figure{order:-1;width:min(92%,460px)}
+.land{aspect-ratio:2.2}
+.rex{width:38%;left:0}
+section{width:min(100%,480px)}
+h1,p{text-align:center}
+h1{font-size:clamp(34px,9vw,48px)}
+p{font-size:16px;margin:4px 0 18px}
+nav{gap:11px}
+a{padding:11px 14px;font-size:16px}
+.brand{font-size:28px}
+footer{font-size:13px}
+}
+</style><link rel="canonical" href="https://gabrielsavescu93-ux.github.io/giustabi-privacy/"></head>
 <body>
-<header class="banner"><img src="giustabi-banner-original.png" width="1600" height="616" alt="Giustabi"></header>
-<main class="landing">
-<h1>BighiPlay</h1>
-<p class="subtitle">Privacy policy · Politica de confidențialitate</p>
-<nav aria-label="Choose your language"><ul class="languages choices">
-<li><a href="./ro/" lang="ro" hreflang="ro">Română</a></li>
-<li><a href="./en/" lang="en" hreflang="en">English</a></li>
-<li><a href="./fr/" lang="fr" hreflang="fr">Français</a></li>
-<li><a href="./es/" lang="es" hreflang="es">Español</a></li>
-<li><a href="./it/" lang="it" hreflang="it">Italiano</a></li>
-<li><a href="./de/" lang="de" hreflang="de">Deutsch</a></li>
-<li><a href="./pl/" lang="pl" hreflang="pl">Polski</a></li>
-</ul></nav>
+<header><div class="brand">Bighi<span>Play</span></div><small>Giustabi</small></header>
+<main>
+<section>
+<h1>Alege <span>limba</span></h1>
+<p lang="en">Choose your language</p>
+<nav aria-label="Limbi">
+<a href="./ro/" lang="ro" hreflang="ro">Română</a>
+<a href="./en/" lang="en" hreflang="en">English</a>
+<a href="./fr/" lang="fr" hreflang="fr">Français</a>
+<a href="./es/" lang="es" hreflang="es">Español</a>
+<a href="./it/" lang="it" hreflang="it">Italiano</a>
+<a href="./de/" lang="de" hreflang="de">Deutsch</a>
+<a href="./pl/" lang="pl" hreflang="pl">Polski</a>
+</nav>
+</section>
+<figure><img class="land" src="images/world.jpg" alt="Harta lumii lui Rex"><img class="rex" src="images/rex.png" alt="Rex"></figure>
 </main>
-<footer>Giustabi · BighiPlay / Lumea lui Rex</footer>
+<footer>BighiPlay · Lumea lui Rex</footer>
 <script src="legacy-language.js"></script>
-</body>
-</html>
+</body></html>
+
