@@ -51,3 +51,9 @@ footer{flex-wrap:wrap}
 nav.links {flex-wrap:wrap}
 header article, section article {min-width:0;overflow-wrap:anywhere}
 .bar {flex-wrap:wrap}
+
+.winter {background:#fff5e3}
+.winter small {color:#963a2d}
+.gifts {width:49%;aspect-ratio:1.55;border-radius:34px;background:url(images/winter.jpg) center/cover;display:grid;grid-template-columns:repeat(2,31%);justify-content:center;align-content:center;gap:5%;box-shadow:0 10px #efd6ab}
+.gifts img {width:100%;aspect-ratio:1.28;object-fit:contain;background:#fffaf0;padding:6%;border-radius:16%;box-shadow:0 4px #e3c697}
+@media(max-width:800px){.gifts{width:100%;order:-1}}
